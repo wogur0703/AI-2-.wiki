@@ -20,12 +20,15 @@ ChatGPT :
 // 1부터 10까지의 합을 저장할 변수
 total = 0
 
-// range(1, 11)은 1부터 10까지의 숫자를 의미합니다
+// range(1, 11)은 1부터 10까지의 숫자를 의미합니다*
+
 for i in range(1, 11):
-    // 현재 숫자 i를 total에 더합니다
-    total = total + i
+     // 현재 숫자 i를 total에 더합니다
+     
+total = total + i
 
 // 최종 결과를 출력합니다
+
 print("1부터 10까지의 합:", total)
  
 Gemini : 
